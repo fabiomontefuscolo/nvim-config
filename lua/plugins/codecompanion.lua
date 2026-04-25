@@ -41,7 +41,7 @@ return {
           },
         },
         adapter = os.getenv 'ANTHROPIC_API_KEY' and 'anthropic' or 'copilot',
-        model = 'claude-sonnet-4-20250514',
+        model = 'claude-sonnet-4-6',
       },
     },
     -- note: the log_level is in `opts.opts`
