@@ -27,6 +27,18 @@ vim.o.scrolloff = 10
 vim.o.confirm = true
 
 vim.schedule(function()
+  if vim.env.SSH_TTY or vim.env.SSH_CONNECTION then
+    -- Copy through OSC 52 (works over SSH/multiplexers); paste from the unnamed register
+    local osc52 = require 'vim.ui.clipboard.osc52'
+    local function paste()
+      return { vim.fn.split(vim.fn.getreg '', '\n'), vim.fn.getregtype '' }
+    end
+    vim.g.clipboard = {
+      name = 'OSC 52',
+      copy = { ['+'] = osc52.copy '+', ['*'] = osc52.copy '*' },
+      paste = { ['+'] = paste, ['*'] = paste },
+    }
+  end
   vim.o.clipboard = 'unnamedplus'
 end)
 
