@@ -166,6 +166,7 @@ require('lazy').setup({
   require 'plugins.blink',
   require 'plugins.tokyonight',
   require 'plugins.todo-comments',
+  require 'plugins.tts',
   require 'plugins.bufferline',
   require 'plugins.nvim-treesitter',
 
