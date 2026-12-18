@@ -1,5 +1,5 @@
 local models = {
-  copilot = 'claude-sonnet-5-5',
+  copilot = 'claude-sonnet-5.5',
   kimi = 'kimi-k3',
   deepseek = 'deepseek-v4-pro',
 }
