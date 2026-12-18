@@ -176,7 +176,7 @@ return {
           },
         },
 
-        pyright = {
+        basedpyright = {
           config = {
             filetypes = { 'python' },
             root_markers = { 'pyproject.toml', 'setup.py' },
