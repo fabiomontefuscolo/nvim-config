@@ -1,3 +1,11 @@
+local models = {
+  copilot = 'claude-sonnet-5-5',
+  kimi = 'kimi-k3',
+  deepseek = 'deepseek-v4-pro',
+}
+local adapter = models[os.getenv 'CODECOMPANION_ADAPTER' or ''] and os.getenv 'CODECOMPANION_ADAPTER' or 'copilot'
+local default = { adapter = adapter, model = models[adapter] }
+
 return {
   'olimorris/codecompanion.nvim',
   version = '^20.0.0',
@@ -43,9 +51,10 @@ return {
             }
           },
         },
-        adapter = os.getenv 'ANTHROPIC_API_KEY' and 'anthropic' or 'copilot',
-        model = 'claude-sonnet-4-6',
+        adapter = default,
       },
+      inline = { adapter = default },
+      cmd = { adapter = default },
     },
     -- note: the log_level is in `opts.opts`
     opts = {
