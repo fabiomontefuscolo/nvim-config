@@ -4,7 +4,7 @@ local models = {
   deepseek = 'deepseek-v4-pro',
 }
 local adapter = models[os.getenv 'CODECOMPANION_ADAPTER' or ''] and os.getenv 'CODECOMPANION_ADAPTER' or 'copilot'
-local default = { adapter = adapter, model = models[adapter] }
+local default = { name = adapter, model = models[adapter] }
 
 return {
   'olimorris/codecompanion.nvim',
