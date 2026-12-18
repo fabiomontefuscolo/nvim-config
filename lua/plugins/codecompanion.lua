@@ -1,6 +1,9 @@
 return {
   'olimorris/codecompanion.nvim',
+  version = '^20.0.0',
   dependencies = {
+    'nvim-lua/plenary.nvim',
+    'nvim-treesitter/nvim-treesitter',
     'ravitemer/mcphub.nvim',
   },
   opts = {
