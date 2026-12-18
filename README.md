@@ -94,6 +94,16 @@ The configuration will automatically install Lazy.nvim and all required plugins.
 - A C compiler (for some plugins)
 - (Optional) A Nerd Font for icons
 
+## CodeCompanion
+
+Requires Neovim 0.12+. Select the backend with env vars:
+
+- `CODECOMPANION_ADAPTER` - `copilot` (default), `kimi` or `deepseek`
+- `MOONSHOT_API_KEY` - Kimi (`kimi-k3`)
+- `DEEPSEEK_API_KEY` - DeepSeek (`deepseek-v4-pro`)
+
+Copilot uses `claude-sonnet-5-5`. Check setup with `:checkhealth codecompanion`.
+
 ## Customization
 
 This configuration is designed to be a starting point. Feel free to modify any part of it to suit your needs. The main configuration is organized into modular files in the `lua/plugins` directory.
