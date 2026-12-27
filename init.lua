@@ -176,6 +176,7 @@ require('lazy').setup({
   require 'plugins.gitlinker',
 
   require 'plugins.copilot',
+  require 'plugins.nvim-mcp',
 }, {
   ui = {
     icons = vim.g.have_nerd_font and {} or {
